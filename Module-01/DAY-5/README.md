@@ -1,48 +1,51 @@
-## Ex.No: 5 REVERSE A GIVEN STRING
+# Ex.No:1(E)  STATIC VARIABLE
 
-### AIM:
-To write a Java program that accepts a string from the user and reverses it using a `for` loop.
+## AIM:
+To write a Java program that determines whether a given number is odd or even using a static method. The input number is passed directly to the method, and the result is printed using simple conditional logic.
 
-### ALGORITHM:
+## ALGORITHM :
 1. Start the program.
-2. Import `java.util.Scanner` and create a `Scanner` object to read from standard input.
-3. Read a string from the user into a variable `str` using `sc.nextLine()`.
-4. Initialize an empty string variable `rev = ""`.
-5. Use a `for` loop starting from `i = str.length() - 1` down to `i >= 0`, decrementing `i` each time, and append `str.charAt(i)` to `rev`.
-6. Display the reversed string in the format `"Reversed string: " + rev`.
-7. Close the `Scanner` object.
-8. End.
 
-### PROGRAM:
-```java
+2. Define a class named `Main`.
+
+3. In the `main()` method:
+   a) Declare an integer variable `num` and assign it the value `7`.
+   b) Call the static method `find_Oddeven(num)` and pass `num` as an argument.
+
+4. Define a static method named `find_Oddeven(int num)`:
+   a) Check if `num % 2 == 0`.
+      - If true, print "`num` is even".
+      - Otherwise, print "`num` is odd".
+
+5. End the program.
+
+
+## PROGRAM:
+ ```
 /*
-Program to reverse a given string using Java
+Program to implement a Static Variable using Java
 */
+```
 
-// Main.java
+## Sourcecode.java:
+```
 import java.util.Scanner;
+public class Main{
+public static void main (String[] args){
+int num=7;
+find_Oddeven(num);
+}
 
-public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        String str = sc.nextLine();
-
-        String rev = "";
-
-        for (int i = str.length() - 1; i >= 0; i--) {
-            rev = rev + str.charAt(i);
-        }
-
-        System.out.println("Reversed string: " + rev);
-
-        sc.close();
-    }
+static void find_Oddeven(int num){
+  if(num%2==0) 
+      System.out.println(num+" is even"); 
+  else 
+      System.out.println(num+" is odd");
+ }
 }
 ```
-### output:
+## OUTPUT:
+![image](https://github.com/user-attachments/assets/8f7cdb15-9d19-4cc3-8d20-2c0a25af9899)
 
-<img width="997" height="272" alt="image" src="https://github.com/user-attachments/assets/98a49d16-5b55-4eef-b44e-99beb4a96c79" />
-
-### result:
-Thus, the Java program to reverse a given string was executed and verified successfully.
+## RESULT:
+Thus, the Java program to check whether a number is odd or even using a static method with a fixed input value (7) is successfully created and executed.
