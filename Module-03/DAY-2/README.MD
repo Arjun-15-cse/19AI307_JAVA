@@ -17,6 +17,8 @@ To develop a java program use append() method concatenates the given argument wi
  ```
 /*
 Program to implement a String Buffer using Java
+Developed by: Arjun K
+RegisterNumber: 212224040028
 */
 ```
 
