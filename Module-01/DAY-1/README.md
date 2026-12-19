@@ -16,8 +16,6 @@ To write a Java program that accepts two integer numbers from the user and demon
 ```java
 /*
 Program to demonstrate arithmetic operators using Java
-Developed by: ARJUN K . A.
-RegisterNumber:
 */
 
 // ArithmeticOperations.java
