@@ -24,6 +24,8 @@ To write a Java program that determines whether a given number is odd or even us
  ```
 /*
 Program to implement a Static Variable using Java
+Developed by: Arjun K
+RegisterNumber: 212224040028
 */
 ```
 
