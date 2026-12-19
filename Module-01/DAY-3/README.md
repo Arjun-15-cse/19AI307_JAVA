@@ -1,48 +1,52 @@
-## Ex.No: 3 FACTORIAL OF A NUMBER
+# Ex.No:1(C) CONTROL STATEMENTS
 
-### AIM:
-To write a Java program that accepts a non-negative integer from the user and calculates and displays its factorial using a `for` loop.
+## AIM:
+To develop a Java program to check given number is zero or not.
 
-### ALGORITHM:
-1. Start the program.
-2. Import `java.util.Scanner` and create a `Scanner` object to read from standard input.
-3. Declare an integer variable `n` and read its value from the user.
-4. Initialize a `long` variable `fact = 1` (this also handles the case when `n = 0`, since `0! = 1`).
-5. Use a `for` loop from `i = 1` to `i <= n` and update `fact = fact * i` in each iteration.
-6. Display the result in the format `"Factorial of " + n + " is: " + fact`.
-7. Close the `Scanner` object.
-8. End.
+## ALGORITHM :
+1.	Start the program.
+2.	Declare an integer variable 'num'
+3.	Create a Scanner object 'sc' to read input from the user
+4.	Read an integer input from the user and store it in 'num'
+5.	Check if 'num' is equal to 0:
+a.	If true, print "Given number is Zero"
+b.	If false, print 'num' followed by " is Non-Zero"
+6.	End
 
-### PROGRAM:
-```java
+## PROGRAM:
+ ```
 /*
-Program to find the factorial of a non-negative integer using Java
+Program to implement a class & objects using Java
+Developed by: D.BALA SUBRAMANYAM
+RegisterNumber: 212224040062
 */
+```
 
-// Main.java
+## Sourcecode.java:
+
+```
 import java.util.Scanner;
 
-public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        int n = sc.nextInt();
-
-        long fact = 1;
-
-        for (int i = 1; i <= n; i++) {
-            fact = fact * i;
+public class Demo
+{
+    public static void main(String[] args)
+    {
+       Scanner sc=new Scanner(System.in);
+       int num=sc.nextInt();
+        if(num==0)
+        System.out.println("Given number is Zero");
+        else
+        {
+        	 System.out.println(num+ " is Non-Zero");
         }
-
-        System.out.println("Factorial of " + n + " is: " + fact);
-
-        sc.close();
     }
 }
+
+
 ```
-### output:
 
-<img width="987" height="267" alt="image" src="https://github.com/user-attachments/assets/d1b80bb9-399b-499a-bfb4-4800e90c2877" />
+## OUTPUT:
+<img width="504" alt="image" src="https://github.com/user-attachments/assets/9b9a2b38-6e99-4eba-b01f-e2e592e15150" />
 
-### result:
-Thus, the Java program to calculate and display the factorial of a non-negative integer using a for loop was executed and verified successfully.
+## RESULT:
+Thus, the Java program to check given number is zero or not was created successfully.
