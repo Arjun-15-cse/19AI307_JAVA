@@ -44,7 +44,15 @@ public class PirateCodeLock {
 ```
 ## output:
 
+| | Input | Expected | Got | |
+| :-: | :-: | :--- | :--- | :-: |
+| ✅ | 42 | Weak Code | Weak Code | ✅ |
+| ✅ | 500 | Strong Code | Strong Code | ✅ |
+| ✅ | 123 | Access Denied | Access Denied | ✅ |
+| ✅ | 1000 | Access Denied | Access Denied | ✅ |
 
+Passed all tests! ✅  
+**Correct**
 
 
 ## result:
