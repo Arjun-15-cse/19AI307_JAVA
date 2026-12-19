@@ -22,6 +22,8 @@ To create a java program that returns the sum of all the values in a 2D array.
  ```
 /*
 Program to implement a Multi Dimensional Array using Java
+Developed by: Arjun K
+RegisterNumber: 212224040028
 */
 ```
 
