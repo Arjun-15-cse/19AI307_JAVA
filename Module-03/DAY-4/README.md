@@ -21,6 +21,8 @@ To create a java program using StringTokenizer class that tokenizes a string "My
  ```
 /*
 Program to implement a String Tokenizer using Java
+Developed by: Arjun K
+RegisterNumber: 212224040028
 */
 ```
 
