@@ -1,51 +1,49 @@
-## Ex.No: 1 ARITHMETIC OPERATIONS
+# Ex.No:1(A) CLASS & OBJECTS
 
-### AIM:
-To write a Java program that accepts two integer numbers from the user and demonstrates addition, subtraction, multiplication, division, and modulus operations.
+## AIM:
+To create a class named 'Student' with String variable 'name' and String variable 'address'.
 
-### ALGORITHM:
-1. Start the program.
-2. Import `java.util.Scanner` and create a `Scanner` object to read from standard input.
-3. Declare two integer variables, `num1` and `num2`, and read their values from the user.
-4. Compute `sum = num1 + num2`, `difference = num1 - num2`, `product = num1 * num2`, `quotient = num1 / num2`, and `remainder = num1 % num2`.
-5. Display each computed value on a separate line with its corresponding label.
-6. Close the `Scanner` object.
-7. End.
+## ALGORITHM :
+1.	Start the program.
+2.	Define a class named 'Student'
+3.	Declare a String variable 'name' and initialize it with the value "John"
+4.	Declare a String variable 'address' and initialize it with the value "Chennai"
+5.	Define a class named 'Test'
+6.	Define the 'main' method within the 'Test' class
+7.	Create an object 'obj' of the 'Student' class
+8.	Print the value of 'name' and 'address' variables of the 'obj' object
+9.	End
 
-### PROGRAM:
-```java
+
+
+## PROGRAM:
+ ```
 /*
-Program to demonstrate arithmetic operators using Java
+Program to implement a class & objects using Java
 */
+```
 
-// ArithmeticOperations.java
-import java.util.Scanner;
+## Sourcecode.java:
 
-public class ArithmeticOperations {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int num1 = sc.nextInt();
-        int num2 = sc.nextInt();
-
-        int sum = num1 + num2;
-        int difference = num1 - num2;
-        int product = num1 * num2;
-        int quotient = num1 / num2;
-        int remainder = num1 % num2;
-
-        System.out.println("Sum = " + sum);
-        System.out.println("Difference = " + difference);
-        System.out.println("Product = " + product);
-        System.out.println("Quotient = " + quotient);
-        System.out.println("Remainder = " + remainder);
-
-        sc.close();
+```
+class Student
+{
+    String name;
+    String address;
+}
+public class Main
+{
+    public static void main(String[] args)
+   {
+        Student obj= new Student();        
+        obj.name="John";
+        obj.address="Chennai";
+        System.out.println(obj.name+" "+obj.address);
     }
 }
 ```
-## output:
 
-<img width="986" height="222" alt="Screenshot 2026-12-19 111422" src="https://github.com/user-attachments/assets/e2f72ac1-bc7b-486a-8bea-20d827ad7c4c" />
-
-## result:
-Thus, the Java program to perform arithmetic operations on two integers was executed and verified successfully.
+## OUTPUT:
+![image](https://github.com/user-attachments/assets/4eeffebe-7759-467e-bf87-ccd21a978cdf)
+## RESULT:
+Thus, the class named 'Student' with String variable 'name' and String variable 'address' was created successfully.
