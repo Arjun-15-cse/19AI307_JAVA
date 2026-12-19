@@ -45,3 +45,7 @@ public class PirateCodeLock {
 ## output:
 
 
+
+
+## result:
+Thus, the Java program to validate the pirate ship code lock using nested conditional statements was executed and verified successfully.
