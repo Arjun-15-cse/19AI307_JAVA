@@ -1,44 +1,48 @@
-# Ex.No:1(E)  STATIC VARIABLE
+## Ex.No: 5 REVERSE A GIVEN STRING
 
-## AIM:
-To write a Java program to print student details (name and age), where age is the same for all students. Use a static variable to represent the age and demonstrate its use in accessing a shared value across all class objects
+### AIM:
+To write a Java program that accepts a string from the user and reverses it using a `for` loop.
 
-## ALGORITHM :
-1.	Start the program.
-2.	Create a class named Student.
-3.	Declare a static variable age in the Student class.
-4.	Declare an instance variable name.
-5.	Create a constructor to initialize the student's name.
-6.	Define a method displayDetails() to print the student's name and age.
-7.	In the main method:
-I.	Assign a value to the static variable age.
-II.	Create multiple Student objects with different names.
-III.	Call the displayDetails() method for each student.
-8.	End the program.
+### ALGORITHM:
+1. Start the program.
+2. Import `java.util.Scanner` and create a `Scanner` object to read from standard input.
+3. Read a string from the user into a variable `str` using `sc.nextLine()`.
+4. Initialize an empty string variable `rev = ""`.
+5. Use a `for` loop starting from `i = str.length() - 1` down to `i >= 0`, decrementing `i` each time, and append `str.charAt(i)` to `rev`.
+6. Display the reversed string in the format `"Reversed string: " + rev`.
+7. Close the `Scanner` object.
+8. End.
 
-
-
-## PROGRAM:
- ```
+### PROGRAM:
+```java
 /*
-Program to implement a Static Variable using Java
-Developed by: 
-RegisterNumber:  
+Program to reverse a given string using Java
 */
+
+// Main.java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String str = sc.nextLine();
+
+        String rev = "";
+
+        for (int i = str.length() - 1; i >= 0; i--) {
+            rev = rev + str.charAt(i);
+        }
+
+        System.out.println("Reversed string: " + rev);
+
+        sc.close();
+    }
+}
 ```
+### output:
 
-## Sourcecode.java:
+<img width="997" height="272" alt="image" src="https://github.com/user-attachments/assets/98a49d16-5b55-4eef-b44e-99beb4a96c79" />
 
-
-
-
-
-
-
-## OUTPUT:
-
-
-
-## RESULT:
-Thus, the Java program for the concept of using a static variable for shared data was correctly implemented and verified successfully. 
-
+### result:
+Thus, the Java program to reverse a given string was executed and verified successfully.
